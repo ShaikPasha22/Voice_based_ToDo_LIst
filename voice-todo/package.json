@@ -1,0 +1,11 @@
+{
+  "name": "voice-todo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "install:all": "npm --prefix client install && npm --prefix server install"
+  }
+}
